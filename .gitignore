@@ -1,0 +1,49 @@
+# Local .terraform directories
+**/.terraform/*
+
+# .tfstate files
+*.tfstate
+*.tfstate.*
+
+# Crash log files
+crash.log
+crash.*.log
+
+# Ignore override files as they are usually local
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Include override files you do wish to add to version control using negation
+# !example_override.tf
+
+# Ignore CLI configuration files
+.terraformrc
+terraform.rc
+
+# Sensitive variable files
+*.tfvars
+*.tfvars.json
+
+# Local environment or auto files
+*.auto.tfvars
+*.auto.tfvars.json
+
+# Plan files
+*.tfplan
+
+# Terraform lock file (optional — keep if using Terraform 0.14+ for dependency locking)
+.terraform.lock.hcl
+
+# IDE or OS generated files
+.idea/
+.vscode/
+*.swp
+*.bak
+*.tmp
+.DS_Store
+Thumbs.db
+terraform/.terraform*
+venv/*
+login_project/__pycache**
